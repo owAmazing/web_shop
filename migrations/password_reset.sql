@@ -1,0 +1,3 @@
+ALTER TABLE Users
+  ADD COLUMN reset_hash CHAR(64) NULL UNIQUE,
+  ADD COLUMN reset_expires DATETIME NULL;
