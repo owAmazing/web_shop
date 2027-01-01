@@ -1,0 +1,21 @@
+.workspace{display:grid;grid-template-columns:225px minmax(0,1fr);min-height:100vh;--tblr-primary:#17644e}
+aside{background:#133d34;color:#fff;padding:28px 16px}
+aside a,aside button{display:block;color:#e4f3eb;padding:12px 15px;border:0;background:none;border-radius:8px}
+aside a:hover,aside button:hover,aside [aria-current]{background:#285949;color:white;text-decoration:none}
+.brand{font:bold 22px serif;margin-bottom:24px}
+.brand small{font:13px sans-serif;color:#bcd7bd}
+.identity{border-top:1px solid #ffffff42;margin-top:36px;padding:22px 15px 8px;overflow-wrap:anywhere}
+main{padding:clamp(16px,4vw,58px);max-width:1400px;width:100%;margin:0 auto}
+h1{margin-bottom:24px}
+main .btn-primary{background:#17644e;border-color:#17644e;color:white}
+.tools,.checks{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.tools input{max-width:260px}
+.editor{display:grid;gap:16px;max-width:760px;padding:24px;margin-bottom:24px}
+.editor label{font-weight:600}
+.editor :is(.form-control,.form-select){margin-top:6px}
+.editor img,td img{width:58px;height:48px;object-fit:contain}
+.table td{vertical-align:middle}
+.table{white-space:nowrap;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:16px;margin-bottom:32px}
+.stats strong{font-size:30px;display:block;color:#17644e}
+@media(max-width:820px){.workspace{display:block}aside{padding:8px}aside nav{display:flex;flex-wrap:wrap}aside a,aside button{padding:9px}.brand{margin:0}.identity{margin:6px;padding:6px}}
